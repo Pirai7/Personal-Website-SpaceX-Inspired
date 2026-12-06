@@ -5,13 +5,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Piraisudan | Portfolio</title>
-    <link rel="icon" type="image/png" href="Assets/favicon.ico">
+    <title>Piraisudan — Software &amp; Data Science Engineer</title>
+    <meta name="description" content="Portfolio of Piraisudan K S, a Software and Data Science Engineer building scalable web apps, data analytics pipelines, and clean interactive systems.">
+    <meta name="author" content="Piraisudan K S">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://piraisudan.engineer/">
+    <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Piraisudan — Software &amp; Data Science Engineer">
+    <meta property="og:description" content="Portfolio of Piraisudan K S, a Software and Data Science Engineer building scalable web apps, data analytics pipelines, and clean interactive systems.">
+    <meta property="og:url" content="https://piraisudan.engineer/">
+    <meta property="og:site_name" content="Piraisudan">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Piraisudan — Software &amp; Data Science Engineer">
+    <meta name="twitter:description" content="Portfolio of Piraisudan K S, a Software and Data Science Engineer building scalable web apps, data analytics pipelines, and clean interactive systems.">
+
+    <!-- Schema.org Person JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Piraisudan K S",
+      "alternateName": "Piraisudan",
+      "url": "https://piraisudan.engineer/",
+      "jobTitle": "Software & Data Science Engineer",
+      "description": "Portfolio of Piraisudan K S, a Software and Data Science Engineer building scalable web apps, data analytics pipelines, and clean interactive systems.",
+      "sameAs": [
+        "https://github.com/Pirai7",
+        "https://www.linkedin.com/in/piraisudan-k-s/",
+        "https://leetcode.com/u/Pirai7/"
+      ],
+      "knowsAbout": [
+        "Software Engineering",
+        "Data Science",
+        "Data Analytics",
+        "Web Development"
+      ]
+    }
+    </script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="Styles/styles.css">
 
     <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
@@ -19,7 +62,7 @@
 <!--NAVBAR -->
 
 <header>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Primary Navigation">
 
         <div class="logo">
             PIRAISUDAN K S
@@ -48,6 +91,8 @@
 
 <!-- HERO (LEFT + RIGHT)-->
 
+<main>
+
 <section id="home" class="hero">
 
     <!-- LEFT SIDE -->
@@ -58,9 +103,9 @@
             Piraisudan
         </h1>
 
-        <h2 class="title">
+        <p class="title">
             Developer • Data Scientist • Systems Thinker
-        </h2>
+        </p>
 
         <p class="about-text">
 
@@ -79,7 +124,7 @@
     <div class="right-panel">
 
         <!-- Black Hole Video -->
-        <video id="blackhole-video" autoplay muted loop>
+        <video id="blackhole-video" autoplay muted loop playsinline aria-hidden="true">
             <source src="Assets/blackhole.mp4" type="video/mp4">
             Your browser does not support the video tag.
         </video>
@@ -99,7 +144,7 @@
         <div class="about-grid">
 
             <div class="about-video">
-                <video id="earth-video" autoplay muted loop>
+                <video id="earth-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
                     <source src="Assets/earth.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
@@ -134,11 +179,11 @@
 
         <div class="project-grid">
 
-            <a class="project-card" href="https://github.com/Pirai7/Spotify_data_analysis" target=_blank" rel="noopener noreferrer">
+            <a class="project-card" href="https://github.com/Pirai7/Spotify_data_analysis" target="_blank" rel="noopener noreferrer">
                 Spotify Data Analysis
             </a>
 
-            <a class="project-card" href="http://github.com/Pirai7/Personal-Website-SpaceX-Inspired" target="_blank" rel="noopener noreferrer">
+            <a class="project-card" href="https://github.com/Pirai7/Personal-Website-SpaceX-Inspired" target="_blank" rel="noopener noreferrer">
                 Portfolio Website
             </a>
 
@@ -173,6 +218,8 @@
     </div>
 
 </section>
+
+</main>
 
 
 
