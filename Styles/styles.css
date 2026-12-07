@@ -193,70 +193,22 @@ mask-image: radial-gradient(
   );
 }
 
-/* EARTH VIDEO — FIXED */
-
-#earth-video {
-position: absolute;
-top: 50%;
-left: 40%;                 /* move slightly left */
-transform: translate(-50%, -50%);
-width: 100%;
-height: auto;
-max-width: 1200px;
-max-height: 1200px;
-object-fit: cover;
-
--webkit-mask-image: radial-gradient(
-    circle,
-    white 60%,
-    transparent 100%
-);
-
-mask-image: radial-gradient(
-    circle,
-    white 60%,
-    transparent 100%
-);
-}
-
-.about-grid {
-display: flex;
-align-items: center;      /* vertical alignment */
-justify-content: space-between;
-gap: 40px;                /* space between earth and text */
-flex-wrap: nowrap;        /* keep side-by-side */
-}
-
-.about-video {
-flex: 1;                  /* take available space */
-height: 700px;
-position: relative;
-display: flex;
-align-items: center;
-justify-content: center;
-overflow: hidden;
-}
+/* ABOUT SECTION */
 
 .about-content {
-flex: 1;
-max-width: 520px;         /* keeps text readable */
+max-width: 720px;         /* keeps text readable */
+margin: 0 auto;
+text-align: center;
+}
+
+.about-content h2 {
+margin-bottom: 20px;
 }
 
 .about-content p {
-text-align: left;
+text-align: center;
 line-height: 1.8;
 color: #ccc;
-}
-
-@media (max-width: 900px) {
-.about-grid {
-    flex-direction: column;
-}
-
-.about-video,
-.about-content {
-    width: 100%;
-}
 }
 
 /* SECTIONS*/
