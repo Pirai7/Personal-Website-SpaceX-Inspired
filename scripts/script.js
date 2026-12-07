@@ -7,7 +7,7 @@ schemaScript.textContent = JSON.stringify({
   "name": "Piraisudan K S",
   "alternateName": "Piraisudan",
   "url": "https://piraisudan.engineer/",
-  "jobTitle": "Software & Data Science Engineer",
+  "jobTitle": "Data Scientist and Software Engineer",
   "description": "Portfolio of Piraisudan K S, a Software and Data Science Engineer building scalable web apps, data analytics pipelines, and clean interactive systems.",
   "sameAs": [
     "https://github.com/Pirai7",
